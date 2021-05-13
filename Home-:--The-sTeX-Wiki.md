@@ -1,5 +1,4 @@
-## Welcome to the sTeX wiki!
-It hosts the community documentation on the **sTeX** project hosted at https://github.com/sLaTeX. Please feel free to contribute. 
+The sTeX wiki hosts the community documentation on the **sTeX** project hosted at https://github.com/sLaTeX. Please feel free to contribute. 
 
 ## Getting Started
 There are two ways of using **sTeX**:
