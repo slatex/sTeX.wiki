@@ -1,4 +1,4 @@
-## Welcome to the sTeX wiki!##  
+## Welcome to the sTeX wiki!
 It hosts the community documentation on the **sTeX** project hosted at https://github.com/sLaTeX. Please feel free to contribute. 
 
 ## Getting Started
